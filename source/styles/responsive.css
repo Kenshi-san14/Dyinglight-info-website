@@ -1,0 +1,509 @@
+﻿@media (max-width: 1250px) {
+
+    .bgvideo {
+        overflow: hidden;
+    }
+
+    .bgvideo,
+    .bgvideo video,
+    .effect {
+        height: 35vh;
+    }
+
+    .video-text h1 {
+        font-size: 3.5em;
+    }
+
+    .dl-container_1,
+    .dl-container_2,
+    .dl-container_4 {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .dl-container_3 {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+
+    .left-text,
+    .right-text {
+        font-size: 1.5em;
+        margin: 15px;
+        padding: 15px;
+    }
+
+    .general1 img,
+    .general2 img,
+    .dl1 img,
+    .dl2 img,
+    .dl3 img {
+        max-width: 80%;
+        margin: 10px auto;
+    }
+
+
+    .general3 img {
+        max-width: 200px;
+    }
+
+    .persons img {
+        max-width: 200px;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        align-items: center;
+
+    }
+
+    .footer-img {
+        grid-column: 1;
+    }
+
+    .footer-img img {
+        max-width: 150px;
+    }
+
+    .footer-text {
+        grid-column: 2;
+        text-align: center;
+        font-size: 1em;
+    }
+
+    .media-links {
+        grid-column: 3;
+        justify-self: center;
+        gap: 1.5em;
+    }
+
+    .media-links img {
+        width: 35px;
+    }
+
+    .scroll-up {
+        padding: 0.8rem;
+        font-size: 1.2rem;
+    }
+
+    .show-scroll-btn {
+        bottom: 1.5rem;
+    }
+
+    .scroll-up.near-footer {
+        bottom: 6rem;
+    }
+}
+
+
+
+@media (max-width: 850px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .bgvideo,
+    .effect {
+        height: 25vh;
+        overflow: hidden;
+    }
+
+
+    label[for="burger-toggle"] {
+        display: block !important;
+    }
+
+    .navbar {
+        padding: 0 20px;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+    }
+
+    .logo-link {
+        padding: 10px 0;
+        z-index: 1001;
+    }
+
+    .logo-link img {
+        max-width: 100px;
+    }
+
+    .nav-list {
+        position: fixed;
+        left: 0;
+        right: 0;
+        top: 0;
+        background-color: rgba(27, 27, 27, 0.990);
+        padding-top: 50px;
+        z-index: 999;
+        flex-direction: column;
+        text-align: left;
+        height: auto;
+        overflow-y: auto;
+        transform: translateY(-100%);
+        transition: transform 0.4s ease;
+    }
+
+    #burger-toggle:checked~.nav-list {
+        transform: translateY(0);
+    }
+
+    .nav-list>a {
+        display: block;
+        width: 100%;
+        padding: 1em 2em;
+    }
+
+    .dropdown {
+        width: 100%;
+        display: block;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .dropdown>a {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding: 1em 2em;
+        font-size: 1.1em;
+        color: white;
+        text-decoration: none;
+        transition: background 0.3s;
+        cursor: pointer;
+    }
+
+    .dropdown>a:hover {
+        background: rgba(243, 104, 10, 0.1);
+    }
+
+    .dropdown>a i {
+        transition: transform 0.3s ease;
+        font-size: 0.9em;
+    }
+
+    .dropdown.active>a i {
+        transform: rotate(180deg);
+        color: #f3680a;
+    }
+
+    .dropdown-menu {
+        position: static;
+        background: rgba(0, 0, 0, 0.3);
+        border: none;
+        opacity: 1;
+        pointer-events: auto;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+    }
+
+    .dropdown.active .dropdown-menu {
+        max-height: 500px;
+    }
+
+    .dropdown-menu a {
+        display: block;
+        padding: 0.8em 3em;
+        height: auto;
+        font-size: 0.95em;
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        transition: all 0.3s;
+    }
+
+
+    .bgvideo,
+    .bgvideo video,
+    .effect {
+        height: 25vh;
+    }
+
+    .video-text h1 {
+        font-size: 3em;
+    }
+
+    .dl-font {
+        font-size: 0.9em;
+    }
+
+    .text-container,
+    .left-text,
+    .right-text {
+        font-size: 1.2em;
+        margin: 10px;
+        padding: 12px;
+    }
+
+    h2 {
+        font-size: 1.8em;
+    }
+
+    .dl-container_1,
+    .dl-container_2,
+    .dl-container_4 {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .dl-container_3 {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+
+    .general1 img,
+    .general2 img,
+    .dl1 img,
+    .dl2 img,
+    .dl3 img {
+        max-width: 80%;
+    }
+
+    .general3 img,
+    .persons img {
+        max-width: 150px;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        align-items: center;
+    }
+
+    .footer-img,
+    .footer-text,
+    .media-links {
+        grid-column: 1;
+    }
+
+
+    .footer-img img {
+        max-width: 120px;
+    }
+
+    .footer-text {
+        grid-column: 2;
+        text-align: center;
+        font-size: 0.95em;
+    }
+
+    .media-links {
+        grid-column: 3;
+        justify-self: center;
+        gap: 1.2em;
+    }
+
+    .media-links img {
+        width: 30px;
+    }
+
+    .scroll-up {
+        padding: 0.8rem;
+        font-size: 1.2rem;
+    }
+
+    .show-scroll-btn {
+        bottom: 1.5rem;
+    }
+
+    .scroll-up.near-footer {
+        bottom: 6rem;
+    }
+}
+
+
+@media (max-width: 650px) {
+    .bgvideo video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .logo-link img {
+        max-width: 70px;
+    }
+
+    label[for="burger-toggle"] {
+        width: 25px;
+        height: 25px;
+    }
+
+    label[for="burger-toggle"] span {
+        top: 10px;
+    }
+
+    .video-text h1 {
+        font-size: 3em;
+    }
+
+    .dl-container_1,
+    .dl-container_2,
+    .dl-container_3,
+    .dl-container_4 {
+        grid-template-columns: 1fr;
+    }
+
+    .text-container,
+    .left-text,
+    .right-text {
+        font-size: 1em;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+
+    .general3 img,
+    .persons img {
+        max-width: 150px;
+
+    }
+
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-img {
+        order: 1;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .footer-img img {
+        max-width: 150px;
+    }
+
+    .footer-text {
+        order: 2;
+        font-size: 1em;
+        text-align: center;
+        width: 100%;
+        line-height: 1.5;
+    }
+
+    .media-links {
+        order: 3;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .media-links img {
+        width: 30px;
+    }
+
+
+    .nav-list>a,
+    .dropdown>a {
+        font-size: 1em;
+        padding: 0.9em 1.5em;
+    }
+
+    .dropdown-menu a {
+        padding: 0.7em 2.5em;
+        font-size: 0.9em;
+    }
+
+    .scroll-up {
+        padding: 0.8rem;
+        font-size: 1.2rem;
+    }
+
+    .show-scroll-btn {
+        bottom: 1.5rem;
+    }
+
+    .scroll-up.near-footer {
+        bottom: 12rem;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .logo-link img {
+        max-width: 70px;
+    }
+
+    label[for="burger-toggle"] {
+        width: 25px;
+        height: 25px;
+    }
+
+    label[for="burger-toggle"] span {
+        top: 10px;
+    }
+
+    .video-text h1 {
+        font-size: 2.5em;
+    }
+
+    .dl-container_1,
+    .dl-container_2,
+    .dl-container_3,
+    .dl-container_4 {
+        grid-template-columns: 1fr;
+    }
+
+    .text-container,
+    .left-text,
+    .right-text {
+        font-size: 1em;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+
+    .general3 img,
+    .persons img {
+        max-width: 120px;
+
+    }
+
+    .footer-img img {
+        max-width: 120px;
+    }
+
+    .footer-text {
+        font-size: 0.85em;
+    }
+
+    .media-links {
+        gap: 1.2em;
+    }
+
+    .media-links img {
+        width: 25px;
+    }
+
+    .scroll-up {
+        padding: 0.7rem;
+        font-size: 1rem;
+        right: 10px;
+    }
+
+    .show-scroll-btn {
+        bottom: 1.2rem;
+    }
+
+    .scroll-up.near-footer {
+        bottom: 11rem;
+    }
+
+    .nav-list>a,
+    .dropdown>a {
+        font-size: 0.95em;
+        padding: 0.8em 1.2em;
+    }
+
+    .dropdown-menu a {
+        padding: 0.6em 2em;
+        font-size: 0.85em;
+    }
+}

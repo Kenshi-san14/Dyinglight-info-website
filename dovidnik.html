@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Шевель Микола" />
+    <meta name="keywords" content="Dying Light, виживання, зомбі, мутанти, відсилки, секрети, гайди, механіки гри" />
+    <link rel="stylesheet" href="source/styles/general.css">
+    <link rel="stylesheet" href="source/styles/bgvideo.css">
+    <link rel="stylesheet" href="source/styles/dovidnik.css">
+    <link rel="stylesheet" href="source/styles/responsive.css">
+    <script type="text/javascript" src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="source/files/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="source/files/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="source/files/favicon-16x16.png">
+    <link rel="manifest" href="source/files/site.webmanifest">
+    <title>Dyinglight-info</title>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo-link">
+                <a href="https://techland.net/" target="_blank">
+                    <img src="source/files/logo.png" alt="Dying light logo">
+                </a>
+            </div>
+
+            <input id="burger-toggle" type="checkbox">
+            <label for="burger-toggle">
+                <span></span>
+            </label>
+
+            <div class="nav-list">
+                <div class="dropdown">
+                    <a href="index.html">Головна сторінка <i class="fa-solid fa-angle-up"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="index.html#techland">Techland</a>
+                        <a href="index.html#dying-light">Dying light</a>
+                        <a href="index.html#dying-light2">Dying light 2 Stay Human</a>
+                        <a href="index.html#dying-light-beast">Dying light: the Beast</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="dovidnik.html">Довідник виживання<i class="fa-solid fa-angle-up"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#monster">Мутанти</a>
+                        <a href="#secrets">Секрети (відсилки)</a>
+                        <a href="#guide">Гайди гравцям</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="fanati.html">Для фанатів <i class="fa-solid fa-angle-up"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="fanati.html#sound">Саундтреки</a>
+                        <a href="fanati.html#book">Книги</a>
+                    </div>
+                </div>
+                <a href="contacts.html">Контакти</a>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="bgvideo">
+            <video src="source/files/dovidnik-video.mp4" type="video/mp4" autoplay muted loop></video>
+            <div class="effect"></div>
+            <div class="video-text">
+                <h1>ДОВІДНИК <br>ВИЖИВАННЯ
+                </h1>
+            </div>
+        </div>
+        <hr color="black" size="3">
+        <h2 id="monster">Мутанти</h2>
+        <a href="#" class="scroll-up" id="scroll-up">
+            <i class="fas fa-arrow-up"></i>
+        </a>
+        <div class="cards">
+            <div class="card">
+                <img src="source/images/zombi1.png" alt="Зображення Кусаки">
+                <h3>Кусака</h3>
+                <p>
+                    Кусаки найслабший вид мутантів, легко потрапляють у пастки, на початковому рівні особливо не
+                    становлять
+                    загрози, при прокачаному рівні можуть мати при собі зброю або більше здоров'я. Якщо ви зустріли
+                    натовп
+                    кусак на початку гри, краще не наривайтеся, а підготуйтеся
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi2.png" alt="Зображення Заражених">
+                <h3>Заражені</h3>
+                <p>
+                    Нещодавно перетворені люди, швидші та спритніші, ніж кусаки, вони часто з'являються від зайвих
+                    звуків,
+                    створених гравцем. Вони дістануть вас скрізь, куди б ви не пішли або не забралися. Найкращий спосіб
+                    здолати їх — зловити в пастку, зіштовхнути в якусь будівлю або спробувати битися.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi3.png" alt="Зображення Зомбі з балоном">
+                <h3>Зомбі з балоном</h3>
+                <p>
+                    Цей вид мутантів, скажімо так, з сюрпризом: вони мають позаду газовий балон, при ударі по якому
+                    мутант
+                    буде
+                    хаотично злітати і може сильно поранити гравця, якщо той знаходиться поруч, а також залучити інших
+                    мутантів навколо. Найкращий варіант — це вбити його, не намагаючись зачепити балон.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi4.png" alt="Зображення Плевуна">
+                <h3>Плевун (Жаба)</h3>
+                <p>
+                    Мутанти, які плюються отруйними речовинами, завжди стоять на височинах, через що дістати їх буває
+                    складно. Найкращий спосіб битви — ухилятися від плювків і спробувати вбити за допомогою лука або
+                    вогнепальної зброї, в крайньому випадку доведеться добиратися до них, щоб вбити.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi5.png" alt="Зображення Крикуна">
+                <h3>Крикун</h3>
+                <p>
+                    Цей вид вже небезпечніший, бо якщо він вас помітить, тоді вам вже не уникнути орди. У першій частині
+                    це були діти, які кричали, як тільки побачать гравця, тим самим залучаючи зомбі в окрузі. У другій
+                    частині з оновленнями крикуни почали з'являтися майже повсюди у місті, а в The Beast вони стали
+                    зустрічатися лише в особливих
+                    локаціях. Якщо ви зустрілися з ним, то найкраще з ним впорається вогнепальна зброя або гак у другій
+                    частині; якщо з якихось причин немає зброї, то краще тікати подалі якомога швидше.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi6.png" alt="Зображення Бомбардира">
+                <h3>Бомбардир</h3>
+                <p>
+                    Краще до цього виду близько не підходити, його основна ціль — тихенько підкрастися до гравця та
+                    завдати йому багато шкоди, яка може відразу його вбити. Але якщо ви знаходитеся подалі від нього, ви
+                    можете без проблем застосувати вогнепальну зброю, лук або навіть гак допомагає, але будьте обережні,
+                    вибух бомбардира можна використати як на благо (якщо він знаходиться в натовпі зомбі) або
+                    навпаки, він лише додасть зайвих ходячих в окрузі
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi7.png" alt="Зображення Банши">
+                <h3>Банши</h3>
+                <p>
+                    Слабкий вид мутантів, але може завдати багато шкоди гравцеві, вони рідкісні, зустрічаються тільки в
+                    Dying Light 2 та The Beast. Її ціль — забратися на
+                    зомбі або на будь-який інший об'єкт з висоти і зі стрибка напасти на гравця. Найефективніший
+                    спосіб перемоги — встигнути вловити її, доки
+                    вона на землі
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi8.png" alt="Зображення Чарджера">
+                <h3>Чарджер</h3>
+                <p>
+                    Вид мутантів, які люблять таранити усе, що тільки бачать; як тільки бачать гравця, стають
+                    агресивними і
+                    починають на нього бігти з усіх сил, але гравець може використовувати це на благо і його траєкторією
+                    заштовхнути його в якийсь міцний об'єкт, що зробить його вразливим на якийсь час. У таких випадках
+                    цільтеся йому в спину!
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi9.png" alt="Зображення Громили">
+                <h3>Громила</h3>
+                <p>
+                    Небезпечний вид мутантів, завжди ходять із великою арматурою або молотом та мають різні підвиди у
+                    грі. В подальших частинах зазнає колосальних змін у моделі. Він дуже неакуратний у своїх атаках, що
+                    може збити навіть зомбі навколо, але й гравця не обійде стороною і навіть зіб'є його з ніг. Боротися
+                    потрібно не поспішаючи: наприклад, за допомогою силової атаки варто дочекатися першого удару і після
+                    того, як зможете ухилитися, атакувати або бити з відстані.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi10.png" alt="Зображення Руйнівника">
+                <h3>Руйнівник</h3>
+                <p>
+                    Ще більш небезпечний вид, який може одразу ж знищити гравця. У першій частині могли кидати у гравця
+                    великі брили та таранити, у подальших частинах, окрім тарану та шпурлянь, вміє робити ударну хвилю,
+                    яка збиває з ніг. Попри те що мутант завдає дуже багато шкоди, в нього є слабкі місця,
+                    одне з них — голова: якщо вона вразлива, то шкода по ньому буде завдаватися величезна; або під час
+                    оглушення — він повністю вразливий.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi11.png" alt="Зображення Стрибуна">
+                <h3>Стрибун</h3>
+                <p>
+                    Найнебезпечніший вид мутантів у серії Dying Light, вони чимось схожі на вампірів, ховаються по
+                    різних норах удень, а вночі виповзають на полювання. Дуже спритний і найрозумніший вид мутантів,
+                    вони дістануть гравця скрізь, куди не потрапляє денне світло або ультрафіолет, який і є
+                    найефективнішою зброєю проти них, інакше в більшості випадків убити цей вид дуже важко. Краще не
+                    зустрічайтеся з ним, інакше відразу відкинете копита.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi12.png" alt="Зображення Нічного мисливця">
+                <h3>Нічний мисливець</h3>
+                <p>
+                    Вид мутанта, який з'являється тільки в режимі "Я зомбі". По факту це такий же Cтрибун, який боїться
+                    ультрафіолету та денного сонця. Має декілька здібностей, одні з них — це щупальця, по яким мисливець
+                    переміщується по локації, або інші здібності, які він перейняв у інших підвидів (удар об землю,
+                    чуття
+                    знаходити гравців, широку навичку плювуна з токсином). Окрім ультрафіолету також можуть допомогти
+                    шипи. І головне — він не отримує шкоди від падіння, тож підготуйтеся.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi13.png" alt="Зображення Ревенанта">
+                <h3>Ревенант</h3>
+                <p>
+                    Вид мутантів, які з'являються в аномаліях другої частини, вони самі по собі мінібоси. Володіють
+                    декількома здібностями: одна з них — заклик кусак і заражених, або плювки токсином, як у Плевуна. Не
+                    вирізняються здоров'ям, тому впоратися з ними не складе труднощів. Також вони намагаються уникати
+                    гравця
+                    стрибками по своїй локації, тому потрібно бути витривалим, ідучи до них.
+                </p>
+            </div>
+            <div class="card">
+                <img src="source/images/zombi14.png" alt="Зображення Химери">
+                <h3>Химери</h3>
+                <p>
+                    Вид мутантів, які з'являються в Dying Light: The Beast, може посперечатися зі Стрибунами. Вони —
+                    експерименти Барона, які вийшли з-під контролю, кожна з химер різна та копіює по-своєму різні види
+                    мутантів та їхні здібності, у кожної є також дві стадії, в яких вони спочатку борються не в повну
+                    силу,
+                    а потім вже входять у стан агресії. Тому краще перед зустріччю прокачати Кайла на повну.
+                </p>
+            </div>
+        </div>
+
+        <br><br>
+        <hr color="black" size="3">
+        <h2 id="secrets">Секрети (відсилки)</h2>
+        <div class="text-container">
+            <span>Відсилки (або ж Easter egg)</span> - це приховане повідомлення, зображення або функція, розміщена
+            розробниками для гравців, часто як посилання на інші медіа або як секретний бонус. В Dying Light таких
+            відсилок багато, але сайт виділив найцікавіші та, головне, корисні для виживання (від найкумедніших до
+            корисних).
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Відсилка на "Володар Перснів"</h3>
+                Для її отримання необхідно знайти на карті у Нетрях іконку у вигляді щита — там буде супермаркет, і
+                треба
+                буде зайти
+                на його паркування, де ми знайдемо у фургоні
+                вижившого - Нік, який під час супроводження до певної точки скаже наступну фразу: «Ага, ось воно,
+                перстень
+                всевладдя!
+                "Один перстень, щоб правити світом!». Після супроводження Ніка до Вежі Брекена він дасть нагороду у
+                вигляді креслення
+                «Запальничка» — покращення для холодної зброї.
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs1.1.jpg" alt="Місце на карті">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs1.2.jpg" alt="Знаходження Ніка у фургоні">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs1.3.jpg" alt="Підкреслення фрази з Володар Перстнів ">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs1.4.jpg" alt=" Отримання креслення Запальничка ">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Відсилка на "Експалібур"</h3>
+                Для її отримання необхідно знайти на карті від Вежі узбережжя, на якому мутант триматиме наш меч, з
+                яким ми
+                можемо взаємодіяти. Діставати його доведеться довго, але воно того варте, бо фішка цього меча —
+                відкидати
+                мутантів від себе на непогані відстані, якщо затиснути ЛКМ, навіть якщо він зламається. Також не
+                поспішайте йти,
+                бо замість тіла мутанта залишиться креслення меча, щоб його можна було ще раз скрафтити.
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs2.1.jpg" alt="Місце на карті">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs2.2.jpg" alt="Острів на якому знаходиться експалібур">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs2.3.jpg" alt="Знаходження експалібура">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs2.4.jpg" alt="Дочекатись поки догорить вогонь">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs2.5.jpg" alt="Отримати креслення зброї">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Відсилка на "Doctor WHO"</h3>
+                Для її отримання необхідно знайти на карті будівлю Університету в якому буде знаходитись чоловік по
+                імені Фідан, він видасть завдання знайти зброяра Руперта, саме завдання має подальші ланцюжки
+                підзавдань
+                (Ліки, Кубики для хлопця, Підземелля, Троль). Як раз під час виконання Підземелля ви зможете
+                зустріти у
+                підвалі
+                статую яка була прустня в Doctor Who, але не спішить йти, якщо ви виконаєте ланцюг до кінця, тоді
+                Руперт
+                повернетсья у свою майстерну а ви отримаєте нагороду - ксрелення найкрутішої зброї у грі з рідкістю
+                "майстер": Меч ангела та
+                вогнепальну зброю різних рідкостей. Доречі схожа статуя зустрічаєтсья в Нетрях та в Передмісті
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.1.png" alt="Поговорити з Фіданом в університеті">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.2.jpg" alt="Місце на карті">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.3.jpg" alt="Зброяр Руперт">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.4.jpg" alt="Хронологічний ланцюг завдань">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.5.jpg"
+                                alt="Демонстрація по стрілкам для знаходження відсилки">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.6.jpg" alt="Сама статуя">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.7.jpg" alt="Подарунок від Руперта - креслення зброї">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.8.jpg" alt="Вогнепальна зброя як подарунок">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs3.9.jpg" alt="Вогнепальна зброя як подарунок">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                        <span class="indicator" data-slide="5"></span>
+                        <span class="indicator" data-slide="6"></span>
+                        <span class="indicator" data-slide="7"></span>
+                        <span class="indicator" data-slide="8"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Відсилка на "The Mario"</h3>
+                Для її отримання необхідно знайти на карті зону карантина біля якої є непримітні будівлі, на даху
+                однієї
+                з ним шукаємо у димарі зелену трубу та взаємодіємо з нею.Після чого гра переносить у секретну
+                локацію
+                яка нагадує Маріо, перед першим перед першим розривом кубів відлічуємо 5 кубиків від краю і
+                стрибаємо
+                після чого зверху з'явиться секретний куб нагорі якого знаходиться креслення костюма - він дозволить
+                гравцеві не просто під час стрибка з височини летіти вниз а повільно і плавно опускатися при цьому
+                рухаючись в потрібному напрямку
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs4.1.jpg" alt="Місце на карті">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs4.2.jpg" alt="Показ димаря">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs4.3.jpg" alt="Взаємодія з димарем">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs4.4.jpg" alt="Секретна кімната">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs4.5.jpg"
+                                alt="Відрахувавши 5 блоків від обриву стрибнути на п'ятому">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs4.6.jpg" alt="Поява секретного блоку">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs4.7.jpg" alt="Отримання креслення">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs4.8.jpg" alt="Новий костюм для Крейна">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                        <span class="indicator" data-slide="5"></span>
+                        <span class="indicator" data-slide="6"></span>
+                        <span class="indicator" data-slide="7"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Відсилка на "Ходячі Мерці"</h3>
+                Для її отримання необхідно знайти на карті точку що на зображені, як тільки ви врятуєте фермера та
+                його
+                дітей від зомбі, неподалік від його дому стоїть сарай, якщо ви його відкриєте то звідти вилізе група
+                зомбі та крикун. Така ж сцена була й в серіалі, коли герої відкрили сарай в якому була заражена
+                рідня
+                фермерів. За порятурок фермера, його домівка стане безпечною зоною і буде доступний рюкзак, радіо для
+                виклику автомобіля (багі), ліжко та торговець
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs5.1.jpg" alt="Місце на карті">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs5.2.jpg" alt="Допомогти захистити дім фермера">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs5.3.jpg" alt="Біля дому знайти сарай">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs5.4.jpg"
+                                alt="Після взаємодії з сахаєм двері відчиняться і попруть мутанти">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Відсилка на "Breaking bad"</h3>
+                Для її отримання необхідно знайти на карті в DL2 Stay Human на Бульварі Гаррісона ви зустрінете
+                чоловіка
+                що збирає мак для бандитів щоб врятувати сина, раніше він був звичайним учителем хімії. Він видасть
+                завдання "Білі кристали", що в англійській версії гри звучить як Crystal
+                White дуже співзвучно з містером Уайтом так звали головного героя серіалу Breaking Bad. Після
+                проходження завдання, окрім ресурсів ви зможете знайти газету, яка може знадобитися для виконання
+                досягнення "Архіваріус"
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs6.1.jpg" alt="Місце на карті">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs6.2.jpg" alt="Завдання врятувати сина діда">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs6.3.jpg" alt="Схожість діда з Уолтер Уайтом ">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs6.4.jpg" alt="За виконане завдання дадуть ресурси">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs6.5.png"
+                                alt="Газета для для виконання досягнення Архіваріус">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Відсилка на "Minecraft"</h3>
+                Для її отримання необхідно знайти на карті в DL The Beast залізничний міст неподалік Монастиря, на
+                цьому
+                мосту буде печера під обвалом і на одній зі стін заходяться числа 9 та 3/4 (відсилка на Гарі Потера)
+                крізь неї можна пройти і потрапивши всередину ми зустрінемо квадратні блоки які сжохі як в
+                майнкрафті.
+                Якщо знайдемо прохід, потрапимо всередину депо де знаходиться "Золотий поїзд", на одному з його
+                вагонів
+                лежать золоті злитки які можуть вбити мутанів з одного удару, також поряд лежить розхідник з іншою
+                відсилкою
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs7.1.jpg" alt="Місце на карті">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs7.2.jpg" alt="Пройти до перечери">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs7.3.jpg" alt="Інша відсилка на стіні числа 9 та 3/4">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs7.4.jpg" alt="За стіною блоки з майнкрафту">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs7.5.jpg" alt="Знаходження виходу з печери">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs7.6.jpg"
+                                alt="Знаходимо двері які ведуть в іншу область печери">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs7.7.jpg" alt="Золотий поїзд">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/easter-eggs7.8.jpg" alt="Золоті злитки та розхідник">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                        <span class="indicator" data-slide="5"></span>
+                        <span class="indicator" data-slide="6"></span>
+                        <span class="indicator" data-slide="7"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br><br>
+        <hr color="black" size="3">
+        <h2 id="guide">Гайди гравцям</h2>
+        <div class="text-container">
+            У цьому розділі ми поговоримо про геймплей кожної частини, щоб допомогти кожному гравцю вижити у світі
+            апокаліпсису. Повогоримо про вітку навичків - які навички краще усього прокачувати новачку і до яких
+            прагнути в кожній частині; розберемо зброю, холодну, вогнепальну, яка найкраща; як виживати днем та
+            ніччю;
+            на який внутрішньоігровий контент слід звернути увагу новачку
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Вітка навичків</h3>
+                Вітка навичків важлива в кожній частині гри бо без неї персонаж буде менш ефективним ефективним у бою,
+                повільнішим у пересуванні та вразливішим до заражених. Саме прокачка відкриває нові бойові прийоми,
+                покращує паркур і дозволяє виживати вночі, коли небезпека зростає в рази. <br>Основні гілки які сайт
+                рекомендує прокачувати, надані на зображеннях <br><span>Особливу увагу приділяємо наступному:</span><br>
+                -в основній
+                грі DL
+                усього 4 гілки, остання "Легенда" відкриється після прокачування до максимум гілки "Виживання"; <br>-В
+                DL2 з
+                гілкою "Легенди" так само як в першій тільки з витривалістю та силою, але слід зазначити що по усій
+                карті, розкидані інгібітори, що прокачують витривалість та здоров'я Ейдена, краще знаходити та збирати
+                їх у першу чергу;
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/guide1.1.jpg" alt="Вітка навичків в Dying light">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide1.2.jpg" alt="Рекомендована прокачка з вітки виживання">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide1.3.jpg" alt="Рекомендована прокачка з вітки спритності">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide1.4.jpg" alt="Рекомендована прокачка з вітки сили">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide1.5.jpg" alt="Рекомендована прокачка з вітки легенди">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide1.6.jpg"
+                                alt="Рекомендована прокачка з вітки водія (Dying light The Following)">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide1.7.jpg"
+                                alt="Вітка навичків в Dying light 2 Stay Human та рекомендована прокачка з віток спритності та сили">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide1.8.jpg"
+                                alt="Вітка навичків в Dying light the Beast та рекомендована прокачка з віток вживання, звіря, спритності та сили">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                        <span class="indicator" data-slide="5"></span>
+                        <span class="indicator" data-slide="6"></span>
+                        <span class="indicator" data-slide="7"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Зброя</h3>
+                Dying light без зброї це вже не Dying light бо без неї майже неможливо протистояти різним
+                мутантам. <br>-Напочатку гри, вас не будуть закидувати найкращим мачете або битою, тому ви будете ходити
+                з
+                усякими палками, трубами, лопатами та ін. <br>-Найкращу зброю ви будете отримувати поступово при
+                прокачені
+                гілки Виживання та поступово гілка легенди. <br>-Обирайте завжди проти мутантів гостру зброю по типу
+                Мачете,
+                катан, серпів та інших їх аналогів, звичайно ніхто не забороняє використовувати й кувалди та арматури,
+                але вони повільніші у бою. <br><span>-В кожній з частин існує своя рідкість різних кольорів:</span>
+                звичайна (сірий),
+                незвичайна (зелена), рідкісна (синя), дужерідкісна (фіолетова), майстер (помаранчевий), гуру або ж
+                легендарна (золотий).<br>-Також на зброю існують модифікатори, які можуть давати зброї покращення,
+                відновлення міцності та багато інших аспектів. <br>-Видів вогнестрілу та стрілкових багато, тому
+                обов'язково
+                дивіться на шкоду, рідкість та ефективність
+                зброї, якою буде комфортніше справлятися з натовпом мутантів.<br>
+                -Зброю завжди можна купити у продавців, або знайти на карті в відповідних місцях
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/guide2.1.jpg" alt="Зброя яка буде даватися на початку гри">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide2.2.jpg" alt="Рекомендована зброя сайтом для швидкої протидії">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide2.3.jpg" alt="Різноманітність зброї в Dying light">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide2.4.jpg" alt="Вогнепальна зброя в Dying light">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide2.5.jpg" alt="Луки та арбалети в Dying light">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide2.6.jpg"
+                                alt="Рідкість зброї,модифікатори через інвентар, модифікатори через креслення">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide2.7.jpg" alt="Позначка торговців">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide2.8.jpg" alt="Місця де можна знайти зброю 1">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide2.9.jpg" alt="Місця де можна знайти зброю 2">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                        <span class="indicator" data-slide="5"></span>
+                        <span class="indicator" data-slide="6"></span>
+                        <span class="indicator" data-slide="7"></span>
+                        <span class="indicator" data-slide="8"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Як вижити днем</h3>
+                День у Dying light - вважається майже нейтральним, бо днем під промені сонця багато мутантів не
+                вилазять.<br> -Поки є час шукайте та захищайте зони безпеки в яких треба буде ховатися ніччю;
+                <br>-Обшукуйте
+                домівки, фургони, автомобілі та ін. - <span>кожен ресурс в dying light важливий!</span>
+                <br>-Краще уникати зістрічі з землею - та більше паркурити по дахам та уникати різних темних приміщень,
+                в яких можуть знаходитися орди мутантів
+                <br>-Та завжди обов'язково мати при собі зброю та аптечки, інакше по містам кожної частини, прийдеться
+                боротися не тільки з мутантали але й з людьми, що будуть незадоволені вашою присутністю
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/guide3.1.jpg" alt="Позначка безпечної зони в кожній частині гри">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide3.2.jpg"
+                                alt="Різноманітність ресурсів - збирання кожного ресурсу">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide3.3.jpg"
+                                alt="Люди, які не будуть задоволені вашою присутністю">
+                        </div>
+                    </div>
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Як вижити ніччю</h3>
+                Ніч у Dying light - те чого боїться багато гравців, бо у ніч зі своїх домівок виходить багато
+                мутантів в
+                тому числі й найбезпечніші - Стрибуни.<br>-Якщо ж вони помітили вас і почався статус "Погоня" -
+                <span>біжіть
+                    якомога скоріше до найближчої зони безпеки</span><br><span>-Стрибуни бояться ультрафіолету,</span>
+                тому вони не зможуть
+                дістатися гравця просто так, як раз він присутній в зонах безпеки або можна скрафтити
+                УФ-ракети<br>-Краще ніколи не вмикати звичайний ліхтар якщо близько
+                мутант який може його помітити, але у ліхтаря є інша версія - Уф-ліхтар що допоможе справлятися з
+                нічними мутантами ненадовго.<br>-Також пам'ятайте, що під час нічного виживання, ви отримуєте подвійний
+                досвід до гілок прокачки, чим можна користуватися під час швидкого фарму, але подумайте, чи потрібно вам
+                воно?
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/guide4.1.jpg" alt="Ніч - страх кожного гравця в Dying light">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide 4.2.jpg"
+                                alt="Рівень погоні перший, Стрибуни ненавидять ультрафіолет">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide4.3.jpg" alt="УФ ліхтар у гравця завжди собою">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide4.4.jpg" alt="Подвійний досвід за виживання ніччю">
+                        </div>
+                    </div>
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dl-container_5">
+            <div class="left-text">
+                <h3 id="pidpunkt">Виконання внутрішньоігрового контенту</h3>
+                Внутрішньоігровий контент дуже різноманітний, кожен з них принесе гравцю якусь нагороду.<br> -Перш за
+                все -
+                <span>всі побічні завдання важливі!</span> Бо деякі окрім звичайного досвіду до гілок та грошей, можуть
+                давати
+                спеціальні ресурси для гравця, креслення для зброї або ж саму зброю, колекційні предмети та навіть
+                спеціальні інструменти для комфортного проходження. <br>-В кожній частині гри є місця які обов'язково
+                слід
+                відвідувати, наприклад у першій частині це зони карантина - спеціальні випробування, в яких можна
+                отримати багато корисних ресурсів і саме головне - набірі при ЧС які треба віддавати кладівникам, які у
+                свою чергу дадуть досвід для виживання або рівня легенди, у другій частині це різні ВГМ об'єкти а в The
+                Beast це темні приміщення, конвой.<br> -Також не забувайте
+                допомагати тим, хто потребує допомоги, адже врятувавши життя вам можуть відплатити непоганий ресурс.
+                <br>-Виконуйте різні випробування які розкидані на карті в кожній частині гри - вони допможуть трохи
+                швиде
+                прискорити прокачку гілок. <br>-І в останню чергу - <span>насолоджуйтесь грою!</span> Адже частково гра
+                для того і є,
+                щоб
+                проводити вільний час з насолодою або навіть кріхіткою адреналіна
+            </div>
+            <div class="slide-container">
+                <div class="slider">
+                    <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                    <div class="slider-track">
+                        <div class="slider-img">
+                            <img src="source/images/guide5.1.jpg" alt="Персонажі другорядних завдань">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide5.2.jpg" alt="Карантинні зони в Dying light">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide5.3.jpg" alt="Карантинні зони в Dying light 2 Stay Human">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide5.4.jpg" alt="Темні зони та конвої в Dying light the Beast">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide5.5.jpg" alt="Допомога вижившим">
+                        </div>
+                        <div class="slider-img">
+                            <img src="source/images/guide5.6.jpg" alt="Випробування для швидкох прокачки досвіду">
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="slider-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                        <span class="indicator" data-slide="5"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br><br>
+    </section>
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-img">
+                <a href="https://techland.net/" target="_blank">
+                    <img src="source/files/logo.png" alt="Dying light logo">
+                </a>
+            </div>
+            <div class="footer-text">
+                Копіювання © 2026 <div class="dl-font">
+                    DYING&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LIGHT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;INFO.
+                </div><br>
+                Усі права захищені.
+            </div>
+            <div class="media-links">
+                <a href="https://x.com/techlandgames" target="_blank"><img src="source/files/twitter-alt.png"
+                        alt="Twitter(X)"></a>
+                <a href="https://www.facebook.com/TechlandGames/" target="_blank"><img src="source/files/facebook.png"
+                        alt="Facebook"></a>
+                <a href="https://www.instagram.com/techlandgames/" target="_blank"><img src="source/files/instagram.png"
+                        alt="Instagram"></a>
+                <a href="https://www.youtube.com/channel/UCELOp53ps7F22ixRjUPCwZQ" target="_blank"><img
+                        src="source/files/youtube.png" alt="Youtube"></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="" class="lightbox-img">
+        <button class="lightbox-btn lightbox-prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lightbox-btn lightbox-next"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+</body>
+
+</html>

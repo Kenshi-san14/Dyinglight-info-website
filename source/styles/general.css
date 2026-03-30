@@ -1,0 +1,481 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    font-family: "Bebas neue cyrillic";
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/back.jpg");
+    background-attachment: scroll;
+    background-position: center;
+    background-size: cover;
+}
+
+section {
+    text-align: center;
+}
+
+span {
+    color: #f3680a;
+}
+
+#pidpunkt {
+    color: #f3680a;
+    font-weight: normal;
+}
+
+h2 {
+    color: #f3680a;
+    font-weight: normal;
+    margin: 20px auto;
+    padding: 10px;
+    font-size: clamp(2rem, 4vw, 3rem);
+    text-align: center;
+    border-radius: 5px;
+    background: rgb(27, 27, 27);
+    display: inline-block;
+}
+
+.scroll-up {
+    position: fixed;
+    right: 2dvh;
+    bottom: -50%;
+    background-color: rgb(27, 27, 27);
+    padding: 1rem;
+    border-radius: 10px;
+    color: #f3680a;
+    font-size: 1.5rem;
+    z-index: 1000;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .9);
+    transition: bottom .3s,
+        transform .3s;
+    animation: move 2s infinite linear;
+}
+
+
+.show-scroll-btn {
+    bottom: 2rem;
+}
+
+.scroll-up.near-footer {
+    bottom: 6rem;
+}
+
+
+#burger-toggle {
+    display: none;
+}
+
+#burger-toggle:checked~section,
+#burger-toggle:checked~footer {
+    overflow: hidden;
+    height: 100vh;
+}
+
+
+label[for="burger-toggle"] {
+    display: none;
+    position: relative;
+    height: 25px;
+    width: 30px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+label[for="burger-toggle"]::after,
+label[for="burger-toggle"]::before,
+label[for="burger-toggle"] span {
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: #f3680a;
+    transition: .3s;
+    border-radius: 2px;
+}
+
+label[for="burger-toggle"]::before {
+    content: "";
+    top: 0;
+}
+
+label[for="burger-toggle"]::after {
+    content: "";
+    bottom: 0;
+}
+
+label[for="burger-toggle"] span {
+    top: 11px;
+}
+
+#burger-toggle:checked~label[for="burger-toggle"]::after {
+    transform: rotate(45deg);
+    bottom: 10px;
+    background-color: #f3680a;
+}
+
+#burger-toggle:checked~label[for="burger-toggle"]::before {
+    transform: rotate(-45deg);
+    top: 12px;
+    background-color: #f3680a;
+}
+
+#burger-toggle:checked~label[for="burger-toggle"] span {
+    opacity: 0;
+}
+
+#burger-toggle:checked~.nav-list {
+    left: 0;
+    right: 0;
+}
+
+
+
+.navbar {
+    display: flex;
+    background-color: rgb(27, 27, 27);
+    font-size: 1.3em;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.nav-list a {
+    display: block;
+    padding: 1em;
+    text-decoration: none;
+    color: white;
+    white-space: nowrap;
+}
+
+.nav-list a:hover {
+    color: #f3680a
+}
+
+.nav-list a:active {
+    color: #f3b10a
+}
+
+.logo-link {
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.logo-link img {
+    max-width: 150px;
+    transition: transform 0.3s;
+}
+
+.logo-link img:hover {
+    transform: scale(1.1);
+}
+
+
+.dropdown {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.dropdown>a {
+    display: block;
+    padding: 1em;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.2s ease;
+}
+
+.dropdown>a:hover {
+    color: #f3680a;
+}
+
+.dropdown>a:active {
+    color: #f3b10a;
+}
+
+
+.dropdown>a i {
+    margin-left: 1px;
+    transition: transform 0.3s ease;
+}
+
+.dropdown:hover>a i {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(27, 27, 27);
+    min-width: 180px;
+    z-index: 10000;
+    border-radius: 0 0 6px 6px;
+    border-top: 2px solid #f3680a;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease 0.1s;
+}
+
+.dropdown-menu a {
+    display: block;
+    height: 0;
+    overflow: hidden;
+    padding: 0 1em;
+    text-decoration: none;
+    color: white;
+    font-size: 0.9em;
+    border-bottom: 1px solid rgb(50, 50, 50);
+    transition: height 0.25s ease 0.1s, color 0.2s ease;
+}
+
+.dropdown-menu a:last-child {
+    border-bottom: none;
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.dropdown:hover .dropdown-menu a {
+    height: 40px;
+    padding: 0 1em;
+    line-height: 40px;
+}
+
+.dropdown-menu a:hover {
+    color: #f3680a;
+    background-color: rgb(40, 40, 40);
+}
+
+.text-container {
+    color: white;
+    max-width: 95%;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    font-size: 2em;
+    text-align: justify;
+    text-shadow: 0 0 20px #000000;
+}
+
+.left-text {
+    color: white;
+    grid-column: auto;
+    text-align: justify;
+    font-size: 2em;
+    margin: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    text-shadow: 0 2px 20px #000000;
+}
+
+.right-text {
+    color: white;
+    grid-column: auto;
+    text-align: justify;
+    align-items: right;
+    font-size: 2em;
+    margin: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    text-shadow: 0 2px 20px #000000;
+}
+
+.dl-container_1 {
+    display: grid;
+    grid-template-columns: minmax(0, 2.5fr) minmax(0, 1.5fr);
+    align-items: center;
+}
+
+.dl-container_2 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr);
+    align-items: center;
+}
+
+.dl-container_3 {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 1fr);
+    align-items: center;
+}
+
+.dl-container_4 {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: center;
+}
+
+.general1,
+.general2,
+.dl1,
+.persons,
+.dl2,
+.dl3 {
+    grid-column: auto;
+}
+
+.general1 img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    box-shadow: 10px 10px 20px 5px #000000;
+}
+
+.general2 img {
+    max-width: 350px;
+    width: 100%;
+    height: auto;
+    box-shadow: 10px 10px 20px 5px #000000;
+}
+
+
+
+
+.general3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+
+.general3 img {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 10px 10px 20px 5px #000000;
+}
+
+.dl1 img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    box-shadow: 10px 10px 20px 5px #000000;
+    margin: 0.5em;
+}
+
+.persons img {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+    box-shadow: 10px 10px 20px 5px #000000;
+    margin: 0.5em;
+}
+
+.dl2 img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    box-shadow: 10px 10px 20px 5px #000000;
+    margin: 0.5em;
+}
+
+.dl3 img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    box-shadow: 10px 10px 20px 5px #000000;
+    margin: 0.5em;
+}
+
+
+footer {
+    font-size: 1.3em;
+    background: rgb(27, 27, 27);
+    padding: 1em;
+    color: white;
+    text-align: center;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(15, 1fr);
+    grid-template-rows: auto auto;
+}
+
+.footer-img {
+    grid-column: 1/3;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.footer-img img {
+    max-width: 150px;
+    transition: transform 0.3s;
+}
+
+.footer-img img:hover {
+    transform: scale(1.1);
+}
+
+
+.footer-text {
+    grid-column: 6/13;
+    margin: auto;
+    font-size: 1.2em;
+
+}
+
+.media-links {
+    grid-column: 15/15;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+}
+
+.media-links img {
+    width: 40px;
+    transition: transform 0.3s;
+}
+
+.media-links img:hover {
+    transform: scale(1.1);
+}
+
+@font-face {
+    font-family: "Bebas neue cyrillic";
+    src: url("../fonts/Bebas_Neue_Cyrillic.eot");
+    src: url("../fonts/Bebas_Neue_Cyrillic.eot?#iefix") format("embedded-opentype"),
+        url("../fonts/Bebas_Neue_Cyrillic.woff") format("woff"),
+        url("../fonts/Bebas_Neue_Cyrillic.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "DyingLight";
+    src: url("../fonts/DyingLight-Regular.eot");
+    src: url("../fonts/DyingLight-Regular.eot?#iefix") format("embedded-opentype"),
+        url("../fonts/DyingLight-Regular.woff") format("woff"),
+        url("../fonts/DyingLight-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+.dl-font {
+    font-family: "DyingLight";
+    display: inline-block;
+    letter-spacing: -0.20em;
+}
